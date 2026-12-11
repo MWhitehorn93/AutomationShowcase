@@ -11,9 +11,9 @@ This repository highlights my hands-on experience building reliable, scalable, a
 
 **Matthew Whitehorn**  
 Automation Developer | QA Engineer | Software Developer  
-Toronto, Canada  
+UK 
 whitehornmatthew@gmail.com  
-+1 647-546-7728  
++44 7852617728  
 
 I’m passionate about building tools that remove repetitive work, strengthen reliability, and streamline operations.  
 This showcase serves as a practical demonstration of how I approach automation engineering in real environments.
