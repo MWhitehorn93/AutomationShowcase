@@ -11,9 +11,7 @@ This repository highlights my hands-on experience building reliable, scalable, a
 
 **Matthew Whitehorn**  
 Automation Developer | QA Engineer | Software Developer  
-Toronto, Canada  
 whitehornmatthew@gmail.com  
-+1 647-546-7728  
 
 I specialize in designing and building automated testing and workflow systems that improve software reliability and reduce manual effort. My core strengths include end-to-end test automation, framework design, and creating scalable, maintainable QA solutions.
 
