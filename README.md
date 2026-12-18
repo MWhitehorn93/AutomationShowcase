@@ -51,6 +51,16 @@ This project is intentionally built as a **technical portfolio** to show:
 
 ---
 
+## AI-Assisted Development
+
+I used GitHub Copilot and ChatGPT to help me along the coding these tests. Following examples is how AI tools helped me. 
+1. Syntax, when I needed reminding on a certain Syntax. AI pointed me in the correct direction. 
+2. Approach, with the help of AI. I assured that I was using the best approach possible keeping things maintainable and scalable. 
+3. Pull Requests, without someone reviewing my code. I enabled AI to carry out my own Pull Requests. 
+
+Along with helping me, I still recognised that the code the tools I used could have been stronger. For example, when I was writing out the API tests. The code was only asserting response code. I recognised that this is not acceptable and ensured I and the AI wrote code which asserted the response body. 
+---
+
 ## Project Structure
 /data         — sample datasets, inputs, and assets used by automation scripts
 /pages        — Page Object Model approach to testing
